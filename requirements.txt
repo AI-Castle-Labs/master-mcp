@@ -1,0 +1,14 @@
+mcp>=0.9.0
+asyncio
+aiohttp
+python-dotenv
+pydantic
+typing-extensions
+openai>=1.0.0
+anthropic>=0.18.0
+httpx>=0.24.0  # Optional: for direct HTTP calls to supermemory API
+crewai>=0.80.0  # Multi-agent orchestration framework
+langchain>=0.3.0  # Required by CrewAI
+rich>=13.0.0  # CLI terminal UI
+nest-asyncio>=1.5.0  # Allows nested event loops for CrewAI sync/async bridging
+

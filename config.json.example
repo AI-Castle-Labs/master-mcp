@@ -1,0 +1,21 @@
+{
+  "mcp_servers": {
+    "mcp-router": {
+      "command": "python3",
+      "args": [
+        "/Users/ash/Desktop/RAGUIUC/internal-dev-tasks/mcp-router/src/mcp_server.py"
+      ],
+      "env": {}
+    },
+    "mcp-coding-agent": {
+      "command": "python3",
+      "args": [
+        "/Users/ash/Desktop/RAGUIUC/internal-dev-tasks/mcp-coding-agent/src/main.py"
+      ],
+      "env": {}
+    }
+  }
+}
+
+
+
