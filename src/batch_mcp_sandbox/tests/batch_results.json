@@ -1,0 +1,2313 @@
+{
+  "execution_summary": {
+    "total_calls": 100,
+    "successful_calls": 100,
+    "failed_calls": 0,
+    "success_rate": 100.0,
+    "execution_time": "0:00:00.202844",
+    "timestamp": "2026-01-04T16:53:54.070902",
+    "strategy": "single_file"
+  },
+  "detailed_results": {
+    "call_6a5abccf_1767525833797": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070252"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_6a5abccf_1767525833797",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_0.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070781"
+    },
+    "call_af38d316_1767525833797": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070280"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_af38d316_1767525833797",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_1.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070787"
+    },
+    "call_45da8fbb_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070287"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_45da8fbb_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_2.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070788"
+    },
+    "call_654c2912_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070292"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_654c2912_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_3.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070789"
+    },
+    "call_f95caa42_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070296"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_f95caa42_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_4.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070790"
+    },
+    "call_4afc7fb6_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070301"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_4afc7fb6_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_5.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070791"
+    },
+    "call_691f9e21_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070315"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_691f9e21_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_6.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070792"
+    },
+    "call_6f1dd4f2_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070320"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_6f1dd4f2_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_7.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070793"
+    },
+    "call_44022b31_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070324"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_44022b31_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_8.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070794"
+    },
+    "call_5af84893_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070327"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_5af84893_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_9.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070795"
+    },
+    "call_d4fe6bc0_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070331"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_d4fe6bc0_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_10.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070796"
+    },
+    "call_d85b39e0_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070334"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_d85b39e0_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_11.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070797"
+    },
+    "call_3824ce71_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070338"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_3824ce71_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_12.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070798"
+    },
+    "call_c03235da_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070342"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_c03235da_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_13.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070799"
+    },
+    "call_0c4c8e2a_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070345"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_0c4c8e2a_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_14.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070800"
+    },
+    "call_2d67952b_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070349"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_2d67952b_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_15.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070801"
+    },
+    "call_a8f37323_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070352"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_a8f37323_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_16.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070802"
+    },
+    "call_9c501567_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070356"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_9c501567_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_17.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070802"
+    },
+    "call_39cd188a_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070360"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_39cd188a_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_18.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070803"
+    },
+    "call_29285c10_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070363"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_29285c10_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_19.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070804"
+    },
+    "call_281fadd1_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070367"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_281fadd1_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_20.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070805"
+    },
+    "call_08e10702_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070370"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_08e10702_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_21.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070806"
+    },
+    "call_edcb64a5_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070374"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_edcb64a5_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_22.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070807"
+    },
+    "call_e77260eb_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070377"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_e77260eb_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_23.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070808"
+    },
+    "call_0dbb184f_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070380"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_0dbb184f_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_24.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070809"
+    },
+    "call_3550fa88_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070384"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_3550fa88_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_25.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070810"
+    },
+    "call_7935c2fb_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070387"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_7935c2fb_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_26.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070811"
+    },
+    "call_3ed7aa79_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070390"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_3ed7aa79_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_27.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070811"
+    },
+    "call_625ca837_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070393"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_625ca837_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_28.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070812"
+    },
+    "call_0e4901d8_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070397"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_0e4901d8_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_29.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070813"
+    },
+    "call_a50cce35_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070400"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_a50cce35_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_30.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070814"
+    },
+    "call_05a89e89_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070403"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_05a89e89_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_31.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070815"
+    },
+    "call_d0658256_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070407"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_d0658256_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_32.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070815"
+    },
+    "call_7dd38c79_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070410"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_7dd38c79_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_33.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070816"
+    },
+    "call_bf73a29d_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070413"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_bf73a29d_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_34.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070817"
+    },
+    "call_60dcae14_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070416"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_60dcae14_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_35.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070818"
+    },
+    "call_5af9c601_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070420"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_5af9c601_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_36.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070819"
+    },
+    "call_f9e51146_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070423"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_f9e51146_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_37.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070819"
+    },
+    "call_3409459e_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070427"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_3409459e_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_38.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070820"
+    },
+    "call_bc2a49a8_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070430"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_bc2a49a8_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_39.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070821"
+    },
+    "call_62252124_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070434"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_62252124_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_40.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070822"
+    },
+    "call_efaa63b9_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070437"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_efaa63b9_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_41.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070822"
+    },
+    "call_24e60fd6_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070441"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_24e60fd6_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_42.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070823"
+    },
+    "call_72fa76f4_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070444"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_72fa76f4_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_43.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070825"
+    },
+    "call_8bc921fc_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070447"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_8bc921fc_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_44.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070826"
+    },
+    "call_a5f7850a_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070451"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_a5f7850a_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_45.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070827"
+    },
+    "call_7f9a49da_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070454"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_7f9a49da_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_46.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070828"
+    },
+    "call_64faed4f_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070457"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_64faed4f_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_47.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070828"
+    },
+    "call_e2493293_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070460"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_e2493293_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_48.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070829"
+    },
+    "call_d850909d_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070463"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_d850909d_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_49.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070830"
+    },
+    "call_47c776a4_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070467"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_47c776a4_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_50.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070831"
+    },
+    "call_48d0e923_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070470"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_48d0e923_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_51.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070831"
+    },
+    "call_088a861b_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070474"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_088a861b_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_52.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070832"
+    },
+    "call_49391f85_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070477"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_49391f85_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_53.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070833"
+    },
+    "call_45376f27_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070481"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_45376f27_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_54.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070834"
+    },
+    "call_26800409_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070484"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_26800409_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_55.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070835"
+    },
+    "call_1fc662e4_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070487"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_1fc662e4_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_56.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070835"
+    },
+    "call_cec795e2_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070491"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_cec795e2_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_57.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070836"
+    },
+    "call_a668905f_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070494"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_a668905f_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_58.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070837"
+    },
+    "call_286d748a_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070497"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_286d748a_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_59.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070838"
+    },
+    "call_204d7a9e_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070501"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_204d7a9e_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_60.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070839"
+    },
+    "call_fcff6ef2_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070504"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_fcff6ef2_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_61.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070840"
+    },
+    "call_1fa16008_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070507"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_1fa16008_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_62.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070840"
+    },
+    "call_d4aba765_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070510"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_d4aba765_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_63.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070841"
+    },
+    "call_7ee85d21_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070514"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_7ee85d21_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_64.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070842"
+    },
+    "call_2a8e74a9_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070517"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_2a8e74a9_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_65.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070843"
+    },
+    "call_b0ae8911_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070520"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_b0ae8911_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_66.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070843"
+    },
+    "call_97f9dc89_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070523"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_97f9dc89_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_67.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070844"
+    },
+    "call_c20f9266_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070526"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_c20f9266_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_68.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070845"
+    },
+    "call_ffc2b387_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070530"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_ffc2b387_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_69.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070846"
+    },
+    "call_c2a67261_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070533"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_c2a67261_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_70.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070846"
+    },
+    "call_beaa54df_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070536"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_beaa54df_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_71.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070847"
+    },
+    "call_6d6c96fd_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070539"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_6d6c96fd_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_72.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070848"
+    },
+    "call_f965aad6_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070542"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_f965aad6_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_73.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070849"
+    },
+    "call_a17ebed3_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070545"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_a17ebed3_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_74.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070850"
+    },
+    "call_3e964701_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070549"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_3e964701_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_75.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070851"
+    },
+    "call_8921d0cf_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070552"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_8921d0cf_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_76.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070851"
+    },
+    "call_1d884f72_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070555"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_1d884f72_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_77.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070852"
+    },
+    "call_0707732a_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070558"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_0707732a_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_78.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070853"
+    },
+    "call_13b58014_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070561"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_13b58014_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_79.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070854"
+    },
+    "call_3da803dc_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070565"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_3da803dc_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_80.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070854"
+    },
+    "call_79754416_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070568"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_79754416_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_81.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070855"
+    },
+    "call_3319832b_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070571"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_3319832b_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_82.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070856"
+    },
+    "call_6296026f_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070574"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_6296026f_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_83.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070857"
+    },
+    "call_dc5ee4d1_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070578"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_dc5ee4d1_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_84.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070858"
+    },
+    "call_9e822670_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070581"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_9e822670_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_85.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070859"
+    },
+    "call_f0c354eb_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070585"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_f0c354eb_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_86.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070866"
+    },
+    "call_acb2bf06_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070588"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_acb2bf06_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_87.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070867"
+    },
+    "call_970cd4ed_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070591"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_970cd4ed_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_88.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070868"
+    },
+    "call_8a163645_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070594"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_8a163645_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_89.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070869"
+    },
+    "call_e9d56dd2_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070598"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_e9d56dd2_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_90.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070870"
+    },
+    "call_e4d65e64_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070601"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_e4d65e64_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_91.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070871"
+    },
+    "call_e1a8a300_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070604"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_e1a8a300_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_92.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070872"
+    },
+    "call_c18e9936_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070607"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_c18e9936_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_93.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070873"
+    },
+    "call_66ce4173_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070610"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_66ce4173_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_94.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070874"
+    },
+    "call_914397a6_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070613"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_914397a6_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_95.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070874"
+    },
+    "call_e8af6d78_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070617"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_e8af6d78_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_96.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070875"
+    },
+    "call_bf3c65e9_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070620"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_bf3c65e9_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_97.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070876"
+    },
+    "call_13644fe8_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070623"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_13644fe8_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_98.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070877"
+    },
+    "call_1606cf67_1767525833798": {
+      "success": true,
+      "result": {
+        "status": "success",
+        "tool": "read_file",
+        "mcp": "filesystem",
+        "result": "Executed read_file successfully",
+        "timestamp": "2026-01-04T16:53:54.070627"
+      },
+      "error": null,
+      "call": {
+        "call_id": "call_1606cf67_1767525833798",
+        "mcp_name": "filesystem",
+        "tool_name": "read_file",
+        "arguments": {
+          "path": "/test/file_99.txt"
+        },
+        "priority": 2,
+        "dependencies": [],
+        "execution_group": "group_0"
+      },
+      "timestamp": "2026-01-04T16:53:54.070877"
+    }
+  }
+}

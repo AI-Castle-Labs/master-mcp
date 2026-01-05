@@ -1,0 +1,46 @@
+version: '3.8'
+
+services:
+  batch-mcp-sandbox:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: batch-mcp-sandbox
+    volumes:
+      - ./:/app/batch_mcp_sandbox
+      - batch-results:/app/results
+      - batch-workdir:/app/workdir
+    environment:
+      - PYTHONUNBUFFERED=1
+      - BATCH_MCP_ENV=docker
+    command: python /app/batch_mcp_sandbox/tests/test_batch_processing.py
+    networks:
+      - mcp-network
+
+  # Example: Additional service for a real MCP server
+  # mcp-filesystem:
+  #   image: mcp-filesystem:latest
+  #   container_name: mcp-filesystem
+  #   volumes:
+  #     - ./test-data:/data
+  #   networks:
+  #     - mcp-network
+
+  # Example: Database MCP server
+  # mcp-database:
+  #   image: postgres:15-alpine
+  #   container_name: mcp-database
+  #   environment:
+  #     POSTGRES_DB: testdb
+  #     POSTGRES_USER: testuser
+  #     POSTGRES_PASSWORD: testpass
+  #   networks:
+  #     - mcp-network
+
+volumes:
+  batch-results:
+  batch-workdir:
+
+networks:
+  mcp-network:
+    driver: bridge

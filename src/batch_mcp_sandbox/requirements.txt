@@ -1,0 +1,11 @@
+# Batch MCP Sandbox Requirements
+# Python 3.11+
+
+# No external dependencies required for core functionality
+# All components use only Python standard library
+
+# Optional: For enhanced features
+# pytest>=7.0.0              # For advanced testing
+# pytest-asyncio>=0.21.0     # For async test support
+# aiohttp>=3.8.0             # For HTTP-based MCP clients
+# docker>=6.0.0              # For Docker integration

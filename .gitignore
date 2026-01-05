@@ -19,9 +19,15 @@ config.json
 
 # Personal/internal files
 personal/
-tests/
 CURSOR_SETUP.md
 TEST_REPORT.md
+
+# Local settings (keep templates, ignore local)
+*.local.json
+settings.local.json
+
+# Ruff cache
+.ruff_cache/
 
 # IDE
 .vscode/
@@ -40,6 +46,18 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.bak
+
+# Sensitive directories and files (do not push)
+.windsurf/
+.claude/
+.scripts/
+CLAUDE.md
+
+# API keys and sensitive configs
+*api_key*
+*apikey*
+API_KEY*
+api-key*
 
 
 

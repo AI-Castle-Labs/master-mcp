@@ -1,0 +1,73 @@
+{
+  "timestamp": "2026-01-04 16:52:48",
+  "benchmarks": [
+    {
+      "name": "Small Batch (5 calls)",
+      "metrics": {
+        "Total Calls": 5,
+        "Collection Time": 3.0994415283203125e-05,
+        "Execution Time": 0.10127711296081543,
+        "Total Time": 0.10130810737609863,
+        "Throughput": "49.35 calls/sec",
+        "Success Rate": "100.0%"
+      }
+    },
+    {
+      "name": "Medium Batch (25 calls)",
+      "metrics": {
+        "Total Calls": 25,
+        "MCP Servers": 3,
+        "Collection Time": 0.0006148815155029297,
+        "Execution Time": 0.6083371639251709,
+        "Total Time": 0.6089520454406738,
+        "Throughput": "41.05 calls/sec",
+        "Avg Time per Call": 0.024333486557006834,
+        "Success Rate": "100.0%"
+      }
+    },
+    {
+      "name": "Large Batch (100 calls)",
+      "metrics": {
+        "Total Calls": 100,
+        "Collection Time": 0.001791238784790039,
+        "Execution Time": 2.0247530937194824,
+        "Total Time": 2.0265443325042725,
+        "Throughput": "49.35 calls/sec",
+        "Avg Time per Call": 0.020247530937194825,
+        "Success Rate": "100.0%"
+      }
+    },
+    {
+      "name": "Parallel vs Sequential",
+      "metrics": {
+        "Calls": 20,
+        "Parallel Time": 0.40561771392822266,
+        "Sequential Time (simulated)": 2.418220043182373,
+        "Speedup": "5.96x",
+        "Time Saved": 2.0126023292541504,
+        "Efficiency": "29.8%"
+      }
+    },
+    {
+      "name": "Query Analysis Workflow",
+      "metrics": {
+        "Query Length": 51,
+        "Total Time": 0.29377293586730957,
+        "Calls Generated": 0,
+        "Analysis Type": "analysis",
+        "Insights Generated": 1
+      }
+    },
+    {
+      "name": "Result Aggregation",
+      "metrics": {
+        "Total Calls": 30,
+        "Execution Time": 0.3641517162322998,
+        "Aggregation Time": 0.04046130180358887,
+        "Total Time": 0.40461301803588867,
+        "Aggregation Overhead": "11.1%",
+        "Results Formatted": 4
+      }
+    }
+  ]
+}
